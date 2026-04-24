@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header_container">
+            <div class="menu">
+                <a href="#">SUPPLEMENT</a>
+                <a href="#">LASER</a>
+                <a href="#">REVIEWS</a>
+                <a href="#">JOURNAL</a>
+                <a href="#">ABOUT</a>
+            </div>
+
+            <div style="scroll-behavior: smooth;" onclick="bob()" class="logo">
+                <img src="logo.png" alt="LYMA">
+            </div>
+
+            <div class="other">
+                <div class="menu2">
+                    <a href="#">HELP & SUPPORT</a>
+                    <a href="#">ACTIVATE</a>
+                    <a href="#">ACCOUNT</a>
+                </div>
+
+                <button onclick="buyButton()">BUY</button>
+            </div>
+
+            <div id="overlay">
+                        <div id="select">
+                            <div class="modal_content">
+                                <button class="close_btn    " onclick="closeButton()">✕</button>
+                                <div class="select_container">
+                                    <h1>BUY</h1>
+
+                                    <div class="input_group">
+                                        <label>Full Name</label>
+                                        <input type="text">
+                                    </div>
+
+                                    <div class="input_group">
+                                        <label>Email</label>
+                                        <input type="email">
+                                    </div>
+
+                                    <div class="input_group">
+                                        <label>Phone number</label>
+                                        <input type="number">
+                                    </div>
+
+                                    <div class="input_group">
+                                        <label>Comment</label>
+                                        <input type="text">
+                                    </div>
+
+                                    <button>BUY</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section1">
+            <div class="section1_container">
+                <h1>THE FUTURE OF WELLNESS.</h1>
+                <p>The perfect balance of science, nature and technology.
+                    <br> Prepare to look and feel your absolute best.
+                </p>
+                <div class="btn1">
+                    <button>SUPPLEMENT</button>
+                    <button>LASER</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section2">
+            <div class="section2_container">
+
+                <div class="var">
+                    <img src="img1.jpg" alt="#">
+                    <div class="var_items">
+                        <h1>Supplement.</h1>
+                        <p>Nine powerful ingredients.</p>
+                        <p>One ultimate formula.</p>
+                        <div class="btn2">
+                            <button>DISCOVER</button>
+                            <button>BUY</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="var">
+                    <img src="img2.jpg" alt="#">
+                    <div class="var_items">
+                        <h1>Laser.</h1>
+                        <p>Ultimate skin regeneration.</p>
+                        <p>A new dawn for beauty.</p>
+                        <div class="btn2">
+                            <button>DISCOVER</button>
+                            <button>BUY</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section3">
+            <div class="section3_container">
+                <h1>THE QUEST FOR BETTER.</h1>
+                <img src="iteams.png" alt="#">
+                <p>
+                    At LYMA, we’re always searching for the perfect balance of science, nature and technology.
+                    Every LYMA product has been designed to work together. We know that when we discover the best,
+                    you’ll discover yours.
+                </p>
+            </div>
+        </section>
+
+        <section class="section4">
+            <div class="section4_container">
+                <h1>Wellness innovation at its scientific best.</h1>
+                <div class="btn4">
+                    <button>SUPPLEMENT</button>
+                    <button>LASER</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section5">
+            <div class="section5_container">
+                <h1>Meet our founder.</h1>
+                <p>Lucy’s story is one you really need to read; it changed an industry forever.</p>
+                <button>READ MORE</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SUPPLEMENT</h3>
+                <ul>
+                    <li><a href="#">Benefits</a></li>
+                    <li><a href="#">Formula</a></li>
+                    <li><a href="#">Immunity</a></li>
+                    <li><a href="#">Journal</a></li>
+                    <li><a href="#">Reviews</a></li>
+                    <li><a href="#">Buy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>LYMA LASER</h3>
+                <ul>
+                    <li><a href="#">LYMA Laser</a></li>
+                    <li><a href="#">Active Mist</a></li>
+                    <li><a href="#">Priming Serum</a></li>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Results</a></li>
+                    <li><a href="#">Journal</a></li>
+                    <li><a href="#">Reviews</a></li>
+                    <li><a href="#">Buy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>ABOUT</h3>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Journal</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Warranty</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>ACCOUNT</h3>
+                <ul>
+                    <li><a href="#">Activate</a></li>
+                    <li><a href="#">My subscription</a></li>
+                    <li><a href="#">Add extras</a></li>
+                    <li><a href="#">My orders</a></li>
+                    <li><a href="#">Account details</a></li>
+                    <li><a href="#">Payment method</a></li>
+                    <li><a href="#">Login details</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>NEWSLETTER</h3>
+                <p>Subscribe to our newsletter.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="LYMA Newsletter">
+                    <button type="submit">SIGN UP</button>
+                </form>
+
+                <div class="footer-bottom">
+                    <div class="social-icons">
+                        <a href="#">YT</a> <a href="#">IN</a> <a href="#">FB</a> <a href="#">IG</a> <a href="#">PI</a>
+                    </div>
+                    <p class="copyright">© LYMA Life Ltd. 2021</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
